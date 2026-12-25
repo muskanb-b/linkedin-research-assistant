@@ -1,1 +1,1 @@
-https://muskanbandta23.github.io/linkedin-research-assistant/
+https://muskanb-b.github.io/linkedin-research-assistant/
